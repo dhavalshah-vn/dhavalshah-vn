@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/dhavalshah-vn/dhavalshah-vn/main/assets/founder-banner.svg" alt="Dhaval Shah — Innovation to Build the Future" width="100%" />
   <br/>
   <a href="https://github.com/Veriklar-Nexus"><img src="https://img.shields.io/badge/Veriklar%20Nexus-Founder-172b4d?style=for-the-badge&labelColor=101b33" alt="Founder at Veriklar Nexus"/></a>
-  <a href="https://github.com/Veriklar-Nexus/QuantVex"><img src="https://img.shields.io/badge/Currently%20Building-QuantVex-087e8b?style=for-the-badge&labelColor=101b33" alt="Currently building QuantVex"/></a>
+  <img src="https://img.shields.io/badge/Building%20for%20the%20Future-Innovation-087e8b?style=for-the-badge&labelColor=101b33" alt="Building for the future through innovation"/>
 </div>
 
 ---
