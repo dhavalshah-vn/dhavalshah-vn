@@ -1,16 +1,13 @@
 <div align="center">
-
-# Dhaval Shah
-
-### Innovation to Build the Future
-
-*Ideas create possibilities. Innovation turns them into reality.*
-
-**Founder · Veriklar Nexus**
-
+  <img src="https://raw.githubusercontent.com/dhavalshah-vn/dhavalshah-vn/main/assets/founder-banner.svg" alt="Dhaval Shah — Innovation to Build the Future" width="100%" />
+  <br/>
+  <a href="https://github.com/Veriklar-Nexus"><img src="https://img.shields.io/badge/Veriklar%20Nexus-Founder-172b4d?style=for-the-badge&labelColor=101b33" alt="Founder at Veriklar Nexus"/></a>
+  <a href="https://github.com/Veriklar-Nexus/QuantVex"><img src="https://img.shields.io/badge/Currently%20Building-QuantVex-087e8b?style=for-the-badge&labelColor=101b33" alt="Currently building QuantVex"/></a>
 </div>
 
 ---
+
+## A little about how I think
 
 I believe the future belongs to those who are willing to think beyond the present, question existing possibilities, and turn ambitious ideas into meaningful work.
 
@@ -26,38 +23,47 @@ The journey is at an early stage, but the ambition is long-term: to transform id
 
 ## Currently Working On
 
-### [QuantVex](https://github.com/Veriklar-Nexus/QuantVex)
-**Beyond Conversations. Towards Intelligent Work.**
-
-An experimental modular AI-agent platform under development, exploring a new way for humans and AI to work together.
-
-The vision is to move beyond simple conversations towards AI systems that can better understand people's intent, learn their requirements, and help them accomplish meaningful work.
-
-[Explore the project →](https://github.com/Veriklar-Nexus/QuantVex)
+<table>
+<tr>
+<td width="112" align="center" valign="middle">
+  <a href="https://github.com/Veriklar-Nexus/QuantVex"><img src="https://img.shields.io/badge/QV-QuantVex-0b1d36?style=for-the-badge&labelColor=087e8b" alt="QuantVex"/></a>
+</td>
+<td valign="middle">
+  <h3><a href="https://github.com/Veriklar-Nexus/QuantVex">QuantVex</a></h3>
+  <strong>Beyond Conversations. Towards Intelligent Work.</strong><br/>
+  An experimental modular AI-agent platform under development, exploring a new way for humans and AI to work together.
+  <br/><br/>
+  The vision is to move beyond simple conversations towards AI systems that can better understand people's intent, learn their requirements, and help them accomplish meaningful work.
+  <br/><br/>
+  <a href="https://github.com/Veriklar-Nexus/QuantVex">Explore the project →</a>
+</td>
+</tr>
+</table>
 
 ## Areas of Interest
 
-- **Entrepreneurship** — exploring opportunities and building meaningful ventures.
-- **Innovation** — turning ambitious ideas into practical possibilities.
-- **Artificial Intelligence** — exploring intelligent systems and human–AI collaboration.
-- **Business Development** — learning, building, and exploring opportunities across sectors.
-- **Long-term Thinking** — creating foundations for sustainable growth.
+| | |
+|:--|:--|
+| **Entrepreneurship** | Exploring opportunities and building meaningful ventures. |
+| **Innovation** | Turning ambitious ideas into practical possibilities. |
+| **Artificial Intelligence** | Exploring intelligent systems and human–AI collaboration. |
+| **Business Development** | Learning, building, and exploring opportunities across sectors. |
+| **Long-term Thinking** | Creating foundations for sustainable growth. |
 
 ## My Approach
 
-- Think beyond existing limitations.
-- Stay curious and keep learning.
-- Start with an idea, then build through action.
-- Value substance over appearance.
-- Focus on long-term possibilities rather than short-term recognition.
+- **Think beyond** existing limitations.
+- **Stay curious** and keep learning.
+- **Start with an idea**, then build through action.
+- **Value substance** over appearance.
+- **Focus on long-term possibilities** rather than short-term recognition.
 
 ---
 
 <div align="center">
-
-*The future is not something we simply wait for. It is something we work towards building.*
-
-**Dhaval Shah**  
-Founder · Veriklar Nexus
-
+  <h3>Think beyond. Build forward.</h3>
+  <em>“The future is not something we simply wait for. It is something we work towards building.”</em>
+  <br/><br/>
+  <strong>Dhaval Shah</strong><br/>
+  Founder · Veriklar Nexus
 </div>
