@@ -1,10 +1,10 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/dhavalshah-vn/dhavalshah-vn/main/assets/founder-banner.svg" alt="Dhaval Shah — Innovation to Build the Future" width="100%" />
   <br/>
-  <img src="https://img.shields.io/badge/Think-Beyond-2563EB?style=for-the-badge" alt="Think Beyond"/>
-  <img src="https://img.shields.io/badge/Explore-New%20Possibilities-06B6D4?style=for-the-badge" alt="Explore New Possibilities"/>
-  <img src="https://img.shields.io/badge/Create-Meaningful%20Value-10B981?style=for-the-badge" alt="Create Meaningful Value"/>
-  <img src="https://img.shields.io/badge/Build-with%20Purpose-7C3AED?style=for-the-badge" alt="Build with Purpose"/>
+  <img src="https://img.shields.io/badge/Think-Beyond-2563EB?style=for-the-badge&labelColor=2563EB" alt="Think Beyond"/>
+  <img src="https://img.shields.io/badge/Explore-New%20Possibilities-06B6D4?style=for-the-badge&labelColor=06B6D4" alt="Explore New Possibilities"/>
+  <img src="https://img.shields.io/badge/Create-Meaningful%20Value-10B981?style=for-the-badge&labelColor=10B981" alt="Create Meaningful Value"/>
+  <img src="https://img.shields.io/badge/Build-with%20Purpose-7C3AED?style=for-the-badge&labelColor=7C3AED" alt="Build with Purpose"/>
 </div>
 
 ---
@@ -37,7 +37,7 @@ The journey is at an early stage, but the ambition is long-term: to transform id
   <br/><br/>
   The vision is to move beyond simple conversations towards AI systems that can better understand people's intent, learn their requirements, and help them accomplish meaningful work.
   <br/><br/>
-  <a href="https://github.com/Veriklar-Nexus/QuantVex">Explore the project →</a>
+  <a href="https://github.com/Veriklar-Nexus/QuantVex">Explore the project -&gt;</a>
 </td>
 </tr>
 </table>
@@ -67,5 +67,5 @@ The journey is at an early stage, but the ambition is long-term: to transform id
   <em>“The future is not something we simply wait for. It is something we work towards building.”</em>
   <br/><br/>
   <strong>Dhaval Shah</strong><br/>
-  Founder · Veriklar Nexus
+  Founder | Veriklar Nexus
 </div>
