@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Dhaval Shah — Innovation to Build the Future</title>
+<desc id="desc">Founder at Veriklar Nexus. Ideas create possibilities. Innovation turns them into reality.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06152d"/><stop offset=".58" stop-color="#0b2850"/><stop offset="1" stop-color="#111a3d"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#27d8ee"/><stop offset="1" stop-color="#7774ff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#18bfff" stop-opacity=".42"/><stop offset="1" stop-color="#18bfff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#52cfff" opacity=".34"/></pattern>
+</defs>
+<rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1335" cy="205" r="300" fill="url(#glow)"/>
+<circle cx="1340" cy="205" r="150" fill="none" stroke="#36cfff" stroke-width="2" opacity=".55"/>
+<circle cx="1340" cy="205" r="118" fill="none" stroke="#36cfff" stroke-width="1.5" stroke-dasharray="5 9" opacity=".6"/>
+<path d="M1180 205 Q1340 -20 1500 205 Q1340 430 1180 205Z" fill="none" stroke="#3bcfff" opacity=".5"/>
+<path d="M1340 55 Q1220 205 1340 355 M1340 55 Q1460 205 1340 355" fill="none" stroke="#3bcfff" opacity=".4"/>
+<path d="M0 350 Q250 275 500 350 T1000 350 T1600 330 L1600 420 L0 420Z" fill="url(#dots)"/>
+<path d="M0 360 Q250 285 500 360 T1000 360 T1600 340" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".85"/>
+<path d="M80 70 V300" stroke="url(#accent)" stroke-width="5"/>
+<text x="120" y="115" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700">Dhaval Shah</text>
+<text x="122" y="158" fill="#b9d7f5" font-family="Arial,Helvetica,sans-serif" font-size="25">Founder  |  Veriklar Nexus</text>
+<text x="120" y="245" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700">Innovation to <tspan fill="#32d8ef">Build the Future</tspan></text>
+<text x="122" y="292" fill="#d4e5f7" font-family="Arial,Helvetica,sans-serif" font-size="25" font-style="italic">Ideas create possibilities. Innovation turns them into reality.</text>
+<rect x="120" y="325" width="150" height="6" rx="3" fill="url(#accent)"/>
+<g fill="#6ce4ff"><circle cx="1240" cy="100" r="5"/><circle cx="1490" cy="155" r="5"/><circle cx="1445" cy="315" r="5"/><circle cx="1190" cy="270" r="5"/></g>
+</svg>
