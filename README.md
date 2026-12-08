@@ -1,10 +1,10 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/dhavalshah-vn/dhavalshah-vn/main/assets/founder-banner.svg" alt="Dhaval Shah — Innovation to Build the Future" width="100%" />
   <br/>
-  <img src="https://img.shields.io/badge/Think-Beyond-182B4D?style=for-the-badge&labelColor=101B33" alt="Think Beyond"/>
-  <img src="https://img.shields.io/badge/Explore-New%20Possibilities-087E8B?style=for-the-badge&labelColor=101B33" alt="Explore New Possibilities"/>
-  <img src="https://img.shields.io/badge/Create-Meaningful%20Value-5B55B6?style=for-the-badge&labelColor=101B33" alt="Create Meaningful Value"/>
-  <img src="https://img.shields.io/badge/Build-with%20Purpose-285B83?style=for-the-badge&labelColor=101B33" alt="Build with Purpose"/>
+  <img src="https://img.shields.io/badge/Think-Beyond-2563EB?style=for-the-badge" alt="Think Beyond"/>
+  <img src="https://img.shields.io/badge/Explore-New%20Possibilities-06B6D4?style=for-the-badge" alt="Explore New Possibilities"/>
+  <img src="https://img.shields.io/badge/Create-Meaningful%20Value-10B981?style=for-the-badge" alt="Create Meaningful Value"/>
+  <img src="https://img.shields.io/badge/Build-with%20Purpose-7C3AED?style=for-the-badge" alt="Build with Purpose"/>
 </div>
 
 ---
